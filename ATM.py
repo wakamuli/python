@@ -17,7 +17,6 @@ while serving:
     remaining = amount  
     i = 0
 
-   
     while i < len(notes):
         count = remaining // notes[i]
         if count > 0:
