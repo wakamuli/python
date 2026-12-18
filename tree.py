@@ -12,3 +12,6 @@ print(Sum)
 Average=(Sum)/5 
 
 print(Average)
+
+x=4//2
+print(x)
